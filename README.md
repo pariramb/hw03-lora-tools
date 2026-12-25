@@ -2,7 +2,7 @@
 
 **Пигунова Яна Витальевна, группа M05-206Б**
 
-Адаптер: [adapter.zip](https://github.com/GITHUB_USER/hw03-lora-tools/releases/download/v1.0/adapter.zip) в [релизе v1.0](https://github.com/GITHUB_USER/hw03-lora-tools/releases/tag/v1.0)
+Адаптер: [adapter.zip](https://github.com//hw03-lora-tools/releases/download/v1.0/adapter.zip) в [релизе v1.0](https://github.com//hw03-lora-tools/releases/tag/v1.0)
 
 Отчёт: [report.md](report.md), таблица вариантов: [experiments.csv](experiments.csv).
 
@@ -27,7 +27,7 @@ python train.py --name final --limit 2000
 Скачайте адаптер, он распакуется в папку `adapter`:
 
 ```bash
-curl -L -o adapter.zip https://github.com/GITHUB_USER/hw03-lora-tools/releases/download/v1.0/adapter.zip
+curl -L -o adapter.zip https://github.com//hw03-lora-tools/releases/download/v1.0/adapter.zip
 unzip adapter.zip
 ```
 
