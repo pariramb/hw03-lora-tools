@@ -1,8 +1,8 @@
 # ДЗ 3. LoRA для вызова инструментов, Qwen3.5-0.8B
 
-**Пигунова Яна Витальевна, группа M05-205**
+**Пигунова Яна Витальевна, группа M05-206Б**
 
-Адаптер: ADAPTER_LINK
+Адаптер: [adapter.zip](https://github.com/GITHUB_USER/hw03-lora-tools/releases/download/v1.0/adapter.zip) в [релизе v1.0](https://github.com/GITHUB_USER/hw03-lora-tools/releases/tag/v1.0)
 
 Отчёт: [report.md](report.md), таблица вариантов: [experiments.csv](experiments.csv).
 
@@ -24,8 +24,15 @@ python train.py --name final --limit 2000
 
 ## Ответы модели
 
+Скачайте адаптер, он распакуется в папку `adapter`:
+
 ```bash
-python predict.py --adapter ADAPTER_ID --input data/test_inputs.jsonl --output test_answers.jsonl
+curl -L -o adapter.zip https://github.com/GITHUB_USER/hw03-lora-tools/releases/download/v1.0/adapter.zip
+unzip adapter.zip
+```
+
+```bash
+python predict.py --adapter adapter --input data/test_inputs.jsonl --output test_answers.jsonl
 python predict.py --adapter none --input data/test_inputs.jsonl --output test_answers_base.jsonl
 ```
 
